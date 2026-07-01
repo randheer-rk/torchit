@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+
+:root {
+  --brand: #ee4c2c;
+  --brand-dark: #cf3c1f;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --surface: #ffffff;
+  --bg: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.code-surface {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.tok-kw {
+  color: #f0883e;
+}
+.tok-str {
+  color: #7ee787;
+}
+.tok-num {
+  color: #79c0ff;
+}
+.tok-com {
+  color: #8b949e;
+  font-style: italic;
+}
+.tok-fn {
+  color: #d2a8ff;
+}
+.tok-builtin {
+  color: #ffa657;
+}
+.tok-decorator {
+  color: #f0883e;
+}
+
+.prose-lesson p {
+  line-height: 1.7;
+}
+.prose-lesson code {
+  background: #f1f5f9;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+  font-size: 0.875em;
+  font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
