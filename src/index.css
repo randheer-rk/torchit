@@ -70,7 +70,7 @@ body {
 .prose-lesson p {
   line-height: 1.7;
 }
-.prose-lesson code {
+.prose-lesson code:not([class]) {
   background: #f1f5f9;
   border: 1px solid var(--line);
   border-radius: 4px;
